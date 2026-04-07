@@ -1,0 +1,61 @@
+[
+  {
+    "id": "q1",
+    "type": "multiple_choice",
+    "question": "Který protokol se primárně používá pro bezpečný přenos webových stránek?",
+    "choices": ["FTP", "HTTP", "HTTPS", "SMTP"],
+    "answer": "HTTPS",
+    "timer": 20,
+    "points": 100
+  },
+  {
+    "id": "q2",
+    "type": "true_false",
+    "question": "Pravda nebo nepravda: DNS převádí doménová jména na IP adresy.",
+    "answer": true,
+    "timer": 20,
+    "points": 80
+  },
+  {
+    "id": "q3",
+    "type": "typing",
+    "question": "Napiš příkaz, který v Linuxu zobrazí seznam souborů.",
+    "answer": "ls",
+    "timer": 25,
+    "points": 120
+  },
+  {
+    "id": "q4",
+    "type": "image_reveal",
+    "question": "Uhádni logo programovacího jazyka, jak se postupně odhaluje.",
+    "answer": "python",
+    "image": "assets/python.png",
+    "timer": 40,
+    "points": 150
+  },
+  {
+    "id": "q5",
+    "type": "multiple_choice",
+    "question": "Která datová struktura používá pořadí FIFO?",
+    "choices": ["Stack", "Queue", "Tree", "Graph"],
+    "answer": "Queue",
+    "timer": 25,
+    "points": 110
+  },
+  {
+    "id": "q6",
+    "type": "true_false",
+    "question": "Pravda nebo nepravda: Git je distribuovaný systém pro správu verzí.",
+    "answer": true,
+    "timer": 20,
+    "points": 80
+  },
+  {
+    "id": "q7",
+    "type": "typing",
+    "question": "Napiš běžné číslo portu pro HTTPS.",
+    "answer": "443",
+    "timer": 25,
+    "points": 130
+  }
+]
